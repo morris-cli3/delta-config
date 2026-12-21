@@ -6,3 +6,4 @@
 	prune = true
 [diff]
 	colorMoved = default
+# rev 14 (2026-12-21): extend output (check=61ms, ref=2e1e)
